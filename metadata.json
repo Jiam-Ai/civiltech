@@ -1,0 +1,7 @@
+{
+  "name": "Civiltech Solutions - Ultimate Reality",
+  "description": "A premier construction and engineering firm specializing in end-to-end residential building, road construction, and modern furnishing solutions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
